@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Afkandan
+Name[fa]=افکندن
+GenericName=Software Uninstaller
+GenericName[fa]=حذف نرم‌افزار
+Comment=Inspect installed software and remove it only through official package-manager tools
+Comment[fa]=شناسایی برنامه‌های نصب‌شده و حذف آن‌ها فقط با ابزار رسمی هر مدیر بسته
+Exec=afkandan
+Icon=afkandan
+Terminal=false
+Categories=System;PackageManager;Utility;
+Keywords=uninstall;package;apt;dpkg;dnf;yum;pacman;flatpak;snap;appimage;
+Keywords[fa]=حذف;بسته;نرم‌افزار;مدیر بسته;افکندن;
+StartupNotify=true
+StartupWMClass=afkandan
